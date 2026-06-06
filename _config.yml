@@ -34,6 +34,6 @@ search:
 # 部署配置
 deploy:
   type: git
-  repo: https://github.com/ghb-coder/ghb-coder.github.io.git
-  branch: gh-pages
+  repo: https://AI-Github-Agent@github.com/ghb-coder/ghb-coder.github.io.git
+  branch: master
   token: AI-Github-Agent
