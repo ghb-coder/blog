@@ -1,0 +1,71 @@
+<%
+if (theme.index.slogan.enable) {
+  page.subtitle = theme.index.slogan.text || config.subtitle || ''
+}
+page.banner_img = theme.index.banner_img
+page.banner_img_height = theme.index.banner_img_height
+page.banner_mask_alpha = theme.index.banner_mask_alpha
+%>
+
+<h1 style="display: none"><%= config.title %></h1>
+
+<div class="home-container">
+  <div class="hero-section">
+    <div class="avatar-wrap">
+      <div class="avatar-placeholder">
+        <span class="avatar-icon">G</span>
+      </div>
+    </div>
+    <h1 class="hero-title"><%= config.author %>'s Blog</h1>
+    <p class="hero-subtitle"><%= config.description %></p>
+    <div class="hero-buttons">
+      <a href="/categories/软件开发/" class="btn btn-tech">技术文章</a>
+      <a href="/categories/读书札记/" class="btn btn-note">读书札记</a>
+    </div>
+  </div>
+  
+  <div class="categories-section">
+    <div class="category-card-wrap">
+      <a href="/categories/软件开发/" class="category-card tech-card">
+        <div class="card-icon tech-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <line x1="9" y1="9" x2="15" y2="9"/>
+            <line x1="9" y1="15" x2="15" y2="15"/>
+          </svg>
+        </div>
+        <h3 class="card-title">技术积累</h3>
+        <p class="card-desc">记录 Java 后端开发、系统设计、数据库优化、工具实践等内容。</p>
+      </a>
+      
+      <a href="/categories/读书札记/" class="category-card book-card">
+        <div class="card-icon book-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+        </div>
+        <h3 class="card-title">读书札记</h3>
+        <p class="card-desc">记录一些书籍笔记，拓宽看世界的角度。</p>
+      </a>
+    </div>
+  </div>
+  
+  <div class="footer-note">
+    <p>本站将持续更新我的开发心得、项目经验与思考，欢迎订阅关注。</p>
+  </div>
+</div>
+
+<style>
+  .banner, .page-header {
+    display: none !important;
+  }
+  .container.nopadding-x-md {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  #board {
+    margin-top: 0 !important;
+    background: transparent !important;
+  }
+</style>

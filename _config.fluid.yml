@@ -1,0 +1,131 @@
+#---------------------------
+# Hexo Theme Fluid Configuration
+#---------------------------
+
+# 全局配置
+favicon: /img/fluid.png
+apple_touch_icon: /img/fluid.png
+tab_title_separator: " - "
+force_https: false
+
+# 代码块配置
+code:
+  copy_btn: true
+  language:
+    enable: true
+    default: "TEXT"
+  highlight:
+    enable: true
+    line_number: true
+    lib: "highlightjs"
+    highlightjs:
+      style: "github gist"
+      style_dark: "dark"
+
+# 暗色模式
+dark_mode:
+  enable: true
+  default: auto
+
+# 主题颜色配置
+color:
+  body_bg_color: "#f5f5f5"
+  body_bg_color_dark: "#181c27"
+  navbar_bg_color: "#ffffff"
+  navbar_bg_color_dark: "#252d38"
+  navbar_text_color: "#333333"
+  navbar_text_color_dark: "#d0d0d0"
+  text_color: "#3c4858"
+  text_color_dark: "#c4c6c9"
+  board_color: "#ffffff"
+  board_color_dark: "#252d38"
+  link_hover_color: "#3498db"
+  link_hover_color_dark: "#3498db"
+
+# 字体配置
+font:
+  font_size: 16px
+  font_family: "Microsoft YaHei, PingFang SC, sans-serif"
+  letter_spacing: 0.02em
+  code_font_size: 85%
+
+# 页头配置
+navbar:
+  blog_title: ""
+  menu:
+    - { key: "首页", link: "/", icon: "iconfont icon-home-fill", name: "主页" }
+    - { key: "软件开发", link: "/categories/软件开发/", icon: "iconfont icon-code", name: "软件开发" }
+    - { key: "读书札记", link: "/categories/读书札记/", icon: "iconfont icon-book-fill", name: "读书札记" }
+    - { key: "归档", link: "/archives/", icon: "iconfont icon-archive-fill", name: "归档" }
+    - { key: "关于", link: "/about/", icon: "iconfont icon-user-fill", name: "关于" }
+
+# 搜索功能
+search:
+  enable: true
+  path: /local-search.xml
+  generate_path: /local-search.xml
+  field: post
+  content: true
+
+# 首页配置
+index:
+  banner_img: ""
+  banner_img_height: 0
+  banner_mask_alpha: 0
+  slogan:
+    enable: false
+  auto_excerpt:
+    enable: false
+  post_meta:
+    date: false
+    category: false
+    tag: false
+  post_sticky:
+    enable: false
+
+# 文章页配置
+post:
+  banner_img: ""
+  toc:
+    enable: true
+    list_number: true
+    max_depth: 3
+
+# 归档页配置
+archive:
+  banner_img: ""
+
+# 分类页配置
+category:
+  banner_img: ""
+
+# 标签页配置
+tag:
+  banner_img: ""
+
+# 关于页配置
+about:
+  banner_img: ""
+
+# 页脚配置
+footer:
+  content: '<a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a>'
+  statistics:
+    enable: true
+    source: "busuanzi"
+
+# 网页访问统计
+web_analytics:
+  enable: false
+
+# 懒加载
+lazyload:
+  enable: true
+  loading_img: /img/loading.gif
+  onlypost: false
+
+# 图标库
+iconfont: //at.alicdn.com/t/c/font_1736178_k526ubmyhba.css
+
+# 自定义 CSS
+custom_css: /css/custom.css

@@ -1,0 +1,39 @@
+title: ghb-coder's Blog
+subtitle: ''
+description: 专注 Java 后端开发，日常纪要 技术文章 读书札记
+author: ghb-coder
+language: zh-CN
+timezone: Asia/Shanghai
+
+permalink: posts/:title/
+
+menu:
+  首页: /
+  软件开发: /categories/软件开发/
+  读书札记: /categories/读书札记/
+  标签: /tags
+  归档: /archives
+  关于: /about
+
+theme: fluid
+per_page: 10
+
+highlight:
+  enable: true
+  line_number: true
+
+feed:
+  type: atom
+  path: atom.xml
+
+search:
+  path: search.xml
+  field: post
+  content: true
+
+# 部署配置
+deploy:
+  type: git
+  repo: https://github.com/ghb-coder/ghb-coder.github.io.git
+  branch: gh-pages
+  token: AI-Github-Agent
