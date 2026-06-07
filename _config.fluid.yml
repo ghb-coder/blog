@@ -54,8 +54,8 @@ navbar:
   blog_title: ""
   menu:
     - { key: "首页", link: "/", icon: "iconfont icon-home-fill", name: "主页" }
-    - { key: "软件开发", link: "/categories/软件开发/", icon: "iconfont icon-code", name: "软件开发" }
-    - { key: "读书札记", link: "/categories/读书札记/", icon: "iconfont icon-book-fill", name: "读书札记" }
+    - { key: "技术文章", link: "/categories/技术文章/", icon: "iconfont icon-code", name: "技术文章" }
+    - { key: "读书札记", link: "/categories/读书札记/", icon: "iconfont icon-category-fill", name: "读书札记" }
     - { key: "归档", link: "/archives/", icon: "iconfont icon-archive-fill", name: "归档" }
     - { key: "关于", link: "/about/", icon: "iconfont icon-user-fill", name: "关于" }
 
